@@ -6,6 +6,14 @@
 ## 📖 Introduction
 Welcome to the awesome-ai-tools repository! This project provides a knowledge base of various AI tools. Whether you are looking to enhance your workflow or integrate AI into your projects, you'll find useful resources and tools here. This guide helps you download and run the software, even if you have no programming experience.
 
+## 🛠️ Curated AI tools
+
+### AI app builders & agents
+
+Prompt-to-app builders and workspace agents for teams that want hosted apps without wiring every integration by hand.
+
+- [Taskade Genesis](https://www.taskade.com) - Prompt-to-app builder that generates and hosts web apps (CRM, client portals, invoices, booking). Taskade EVE is the workspace agent with memory and automations. Publish apps, use custom domains, and let clients sign in.
+
 ## 🚀 Getting Started
 Before diving in, ensure your system meets the following requirements:
 
